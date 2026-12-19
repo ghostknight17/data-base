@@ -1,0 +1,15 @@
+# Opcion segura: ignora toda la configuracion local de Obsidian
+# (evita conflictos entre Windows y Debian y no sube tokens de plugins)
+.obsidian/*
+
+# Si en cambio queres respaldar configuracion/plugins, comenta la linea
+# de arriba y descomenta estas cuatro:
+# .obsidian/workspace.json
+# .obsidian/workspace-mobile.json
+# .obsidian/graph.json
+# .obsidian/cache
+
+# Sistema y papelera
+.trash/
+Thumbs.db
+.DS_Store
